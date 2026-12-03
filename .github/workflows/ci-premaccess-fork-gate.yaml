@@ -111,6 +111,11 @@ jobs:
             # LinkifiedText (alerts 25, 26, 27)
             ["packages/twenty-ui/src/utilities/utils/getSafeUrl.ts"]=32
             ["packages/twenty-ui/src/utilities/utils/__tests__/getSafeUrl.test.ts"]=20
+            # js/disabling-certificate-validation: process-wide
+            # NODE_TLS_REJECT_UNAUTHORIZED=0 removed, deletion only (alerts 18, 19, 20)
+            ["packages/twenty-front/codegen.cjs"]=0
+            ["packages/twenty-front/codegen-metadata.cjs"]=0
+            ["packages/twenty-front/scripts/mock-data/utils.ts"]=0
           )
 
           # Dependency manifests in nested workspaces. Matched only for paths that
