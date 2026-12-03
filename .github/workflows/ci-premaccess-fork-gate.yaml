@@ -102,6 +102,11 @@ jobs:
             # published twenty image only warns when its ref no longer matches ours
             # (see packages/premaccess/UPSTREAM-IMAGE-DRIFT.md)
             [".github/workflows/ci-twenty-apps.yaml"]=24
+            # the twenty-factory dispatch jobs mint a token from upstream's GitHub App key,
+            # which the fork has no access to: guarded to twentyhq/twenty so CI Main is not
+            # red on every push (R488a)
+            [".github/workflows/app-prod-parity-e2e-dispatch.yaml"]=2
+            [".github/workflows/visual-regression-dispatch.yaml"]=1
             # --- SECURITY PATCHES (drop when upstream fixes the alert) ---
             # js/insufficient-password-hash: reset token hashing (alert 23)
             ["packages/twenty-server/src/engine/core-modules/auth/services/reset-password.service.ts"]=32
