@@ -3,8 +3,6 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
 
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
-
 const SERVER_BASE_URL =
   process.env.REACT_APP_SERVER_BASE_URL ?? 'http://localhost:3000';
 const AUTH_EMAIL = 'jane.austen@apple.dev';
